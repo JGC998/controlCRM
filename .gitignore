@@ -1,0 +1,39 @@
+# Dependencias
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Logs y temporales
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Prisma
+/src/generated/prisma
+prisma/dev.db
+
+# Bases de datos y backups
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+/backups/
+
+# Archivos temporales del proyecto
+temp.js
+temp_*.prisma
+nohup.out
+pordondevoy.txt
+hojaDeRuta.md
+
+# Tests
+test-results/
+playwright-report/

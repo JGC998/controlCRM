@@ -1,0 +1,32 @@
+[
+  {
+    "id": "4adc6303-c8ed-48e1-a6da-535d90482a6e",
+    "base": "FABRICANTE",
+    "multiplicador": 1.5,
+    "gastoFijo": 0,
+    "descripcion": "FABRICANTE",
+    "tipo": "General",
+    "categoria": null,
+    "tierCliente": "FABRICANTE"
+  },
+  {
+    "id": "56a3f64b-76be-4dd9-a508-6479a5f92db2",
+    "base": "CLIENTE FINAL",
+    "multiplicador": 2,
+    "gastoFijo": 0,
+    "descripcion": "CLIENTE FINAL",
+    "tipo": "General",
+    "categoria": null,
+    "tierCliente": "CLIENTE FINAL"
+  },
+  {
+    "id": "8ab0bcc3-bba5-4e2d-9e71-b805716a881f",
+    "base": "INTERMEDIARIO",
+    "multiplicador": 1.75,
+    "gastoFijo": 0,
+    "descripcion": "INTERMEDIARIO",
+    "tipo": "General",
+    "categoria": null,
+    "tierCliente": "INTERMEDIARIO"
+  }
+]

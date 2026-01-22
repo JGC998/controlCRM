@@ -1,0 +1,212 @@
+[
+  {
+    "id": "01ed29e6-a09b-44e5-bc69-c7ad59e47c43",
+    "referencia": "EP500/4 4+2",
+    "ancho": 600,
+    "lonas": 4,
+    "pesoPorMetroLineal": 7.08
+  },
+  {
+    "id": "064ae55e-54d0-4834-b334-98501c526bd2",
+    "referencia": "EP500/4 6+2",
+    "ancho": 500,
+    "lonas": 4,
+    "pesoPorMetroLineal": 7.37
+  },
+  {
+    "id": "0de2f066-9d2a-46b6-814f-6eb3e80f7993",
+    "referencia": "EP500/4 8+3",
+    "ancho": 600,
+    "lonas": 4,
+    "pesoPorMetroLineal": 11.42
+  },
+  {
+    "id": "154f6bb8-e2bc-4fb6-9825-db7bffa5f4d6",
+    "referencia": "EP630/4 6+2",
+    "ancho": 1000,
+    "lonas": 4,
+    "pesoPorMetroLineal": 15.03
+  },
+  {
+    "id": "214d76df-7a49-490b-acef-489459ffd4b8",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 500,
+    "lonas": 3,
+    "pesoPorMetroLineal": 4.45
+  },
+  {
+    "id": "22e7e35b-27c4-4dc2-a671-26e7bf23b59f",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 600,
+    "lonas": 3,
+    "pesoPorMetroLineal": 5.34
+  },
+  {
+    "id": "30183cc3-367b-490f-ae3f-be668c2377f8",
+    "referencia": "EP630/4 6+2",
+    "ancho": 800,
+    "lonas": 4,
+    "pesoPorMetroLineal": 12.02
+  },
+  {
+    "id": "346fbea3-c354-430f-b332-c0c126815092",
+    "referencia": "EP 250/2 2+1.5",
+    "ancho": 650,
+    "lonas": 2,
+    "pesoPorMetroLineal": 4.16
+  },
+  {
+    "id": "3c7daff7-2f00-48b8-84fb-664360747a01",
+    "referencia": "FIELTRO15",
+    "ancho": 1800,
+    "lonas": 1,
+    "pesoPorMetroLineal": 6
+  },
+  {
+    "id": "41915489-e648-421a-a3ce-5674778ed777",
+    "referencia": "EP500/4 6+2",
+    "ancho": 600,
+    "lonas": 4,
+    "pesoPorMetroLineal": 8.86
+  },
+  {
+    "id": "50bef0aa-17b9-4747-b168-a96bfdbba620",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 800,
+    "lonas": 3,
+    "pesoPorMetroLineal": 7.12
+  },
+  {
+    "id": "57b9e2bc-3141-4cfc-b1ea-87388dc0b7d1",
+    "referencia": "EP 250/2 2+1.5",
+    "ancho": 440,
+    "lonas": 2,
+    "pesoPorMetroLineal": 3
+  },
+  {
+    "id": "658cd7be-776f-4ada-b162-6857d31bd3a9",
+    "referencia": "EP500/4 8+3",
+    "ancho": 500,
+    "lonas": 4,
+    "pesoPorMetroLineal": 9.5
+  },
+  {
+    "id": "6d382c8d-b48c-47b4-afbb-71b3b7d19821",
+    "referencia": "EP500/4 4+2",
+    "ancho": 1000,
+    "lonas": 4,
+    "pesoPorMetroLineal": 11.8
+  },
+  {
+    "id": "703eb096-e3b0-46ab-a05f-13045d3770cc",
+    "referencia": "EP500/4 4+2",
+    "ancho": 1400,
+    "lonas": 4,
+    "pesoPorMetroLineal": 16.55
+  },
+  {
+    "id": "76c17518-2c23-48ad-bf02-98674a532787",
+    "referencia": "EP 250/2 2+1.5",
+    "ancho": 500,
+    "lonas": 2,
+    "pesoPorMetroLineal": 3.2
+  },
+  {
+    "id": "7d7e9d42-61ba-43d6-aaac-bd864ec24a7a",
+    "referencia": "EP500/4 4+2",
+    "ancho": 800,
+    "lonas": 4,
+    "pesoPorMetroLineal": 9.44
+  },
+  {
+    "id": "86df7932-ef67-4159-b0bd-a51699270730",
+    "referencia": "EP 250/2 2+1.5",
+    "ancho": 600,
+    "lonas": 2,
+    "pesoPorMetroLineal": 3.84
+  },
+  {
+    "id": "a2dd52cd-7989-4c87-812e-f0469e3d61f6",
+    "referencia": "EP500/4 4+2",
+    "ancho": 550,
+    "lonas": 4,
+    "pesoPorMetroLineal": 6.34
+  },
+  {
+    "id": "a64220db-6cf0-4196-8881-2346b99b02f1",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 400,
+    "lonas": 3,
+    "pesoPorMetroLineal": 3.56
+  },
+  {
+    "id": "ab118d98-73bd-4f4a-9aa1-c47e11d235cc",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 1000,
+    "lonas": 3,
+    "pesoPorMetroLineal": 8.9
+  },
+  {
+    "id": "b5194019-a197-4bad-83bf-5070e7f5eacd",
+    "referencia": "EP500/4 4+2",
+    "ancho": 500,
+    "lonas": 4,
+    "pesoPorMetroLineal": 5.95
+  },
+  {
+    "id": "b69dbc84-0122-47aa-a07e-0abae6b78285",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 650,
+    "lonas": 3,
+    "pesoPorMetroLineal": 5.79
+  },
+  {
+    "id": "d548833f-53e0-4a98-be5c-13cd343705c5",
+    "referencia": "EP630/4 6+2",
+    "ancho": 1200,
+    "lonas": 4,
+    "pesoPorMetroLineal": 18.04
+  },
+  {
+    "id": "db57f361-6f27-43fe-b466-58affe2cc380",
+    "referencia": "EP500/4 4+2",
+    "ancho": 1600,
+    "lonas": 4,
+    "pesoPorMetroLineal": 18.88
+  },
+  {
+    "id": "e2b22097-afb2-4f1b-aab6-65a86b8cdf1c",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 540,
+    "lonas": 3,
+    "pesoPorMetroLineal": 5.13
+  },
+  {
+    "id": "e71ccef8-b3aa-4b6d-a24d-1cb156db9a8f",
+    "referencia": "EP 250/2 2+1.5",
+    "ancho": 400,
+    "lonas": 2,
+    "pesoPorMetroLineal": 2.56
+  },
+  {
+    "id": "ea48a05a-7ba8-4dbd-8ab9-208c2ff153ee",
+    "referencia": "EP500/4 4+2",
+    "ancho": 1200,
+    "lonas": 4,
+    "pesoPorMetroLineal": 14.16
+  },
+  {
+    "id": "f8af2be5-8e96-4d3c-a2dc-3216a79dd234",
+    "referencia": "EP500/4 4+2",
+    "ancho": 650,
+    "lonas": 4,
+    "pesoPorMetroLineal": 7.67
+  },
+  {
+    "id": "fd481dea-fa07-4e7c-944e-60b143537682",
+    "referencia": "EP400/3 3+1.5",
+    "ancho": 1250,
+    "lonas": 3,
+    "pesoPorMetroLineal": 11.9
+  }
+]

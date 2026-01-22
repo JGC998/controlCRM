@@ -120,4 +120,4 @@ DATABASE_URL="mysql://user:password@localhost:3306/taller"
 
 ## 📄 Licencia
 
-Proyecto privado.
+Proyecto privado.# controlCRM
